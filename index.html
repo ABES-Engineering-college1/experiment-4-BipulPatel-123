@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking Form</title>
+</head>
+<body>
+  <table border="2" cellpadding="5" cellspacing="0" align="center">
+     <tr> <th>
+          <h1 align="center">Hotel Room Booking Form</h1>
+    <form>
+        <table align="center" border="0" cellpadding="5">
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Phone:</td>
+                <td><input type="text" name="phone"></td>
+            </tr>
+            <tr>
+                <td>Check-in Date:</td>
+                <td><input type="date" name="Check-in"></td>
+            </tr>
+            <tr>
+                <td>Check-out Date:</td>
+                <td><input type="date" name="Check-out"></td>
+            </tr>
+            <tr>
+                <td>Room Type:</td>
+                <td>
+                    <select name="roomtype">
+                        <option>Single Room</option>
+                        <option>Double Room</option>
+                        <option>Suite</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Number of Guests:</td>
+                <td><input type="number" name="guests"></td>
+            </tr>
+            <tr>
+                <td>Special Requests:</td>
+                <td><textarea name="requests" rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Book Now">
+                    <input type="reset" value="Reset Form">
+                </td>
+            </tr>
+        </table>
+     </form>
+       </th>
+      </tr>
+   </table>
+</body>
+</html>
